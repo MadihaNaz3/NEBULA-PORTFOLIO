@@ -11,13 +11,15 @@
 document.addEventListener("DOMContentLoaded", () => {
     const loader = document.getElementById("loader");
 
-    if (loader) {
-        setTimeout(() => {
-            loader.classList.add("hide");
-        }, 800);
-    }
-});
+    if (!loader) return;
 
+    const hideLoader = () => {
+        loader.classList.add("hide");
+    };
+
+    setTimeout(hideLoader, 800);
+    setTimeout(hideLoader, 5000);
+});
 
 
 // 2. MOBILE NAVBAR
