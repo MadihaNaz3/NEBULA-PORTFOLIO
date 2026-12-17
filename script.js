@@ -6,13 +6,18 @@
 
 // 1. LOADING SCREEN
 
-window.addEventListener("load", () => {
+// 1. LOADING SCREEN
+
+document.addEventListener("DOMContentLoaded", () => {
     const loader = document.getElementById("loader");
 
-    setTimeout(() => {
-        loader.classList.add("hide");
-    }, 1200);
+    if (loader) {
+        setTimeout(() => {
+            loader.classList.add("hide");
+        }, 800);
+    }
 });
+
 
 
 // 2. MOBILE NAVBAR
