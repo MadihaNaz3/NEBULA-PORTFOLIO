@@ -55,6 +55,7 @@ const skills = [
 ];
 
 const skillsGrid = document.getElementById("skillsGrid");
+let Skills = JSON.parse(localStorage.getItem("nebulaSkills")) || [];
 
 function displaySkills() {
     skillsGrid.innerHTML = "";
@@ -65,7 +66,7 @@ function displaySkills() {
         card.className = "skill-card";
 
         const icon = document.createElement("i");
-        icon.setAttribute("data-lucide", skill.icon);
+        icon.setAttribute("data-lucide", skill.icon || "code");
 
         const heading = document.createElement("h3");
         heading.textContent = skill.name;
