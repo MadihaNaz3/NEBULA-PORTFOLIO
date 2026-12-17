@@ -140,13 +140,15 @@ displayProjectsList.forEach((project, index) => {
 
         const card = document.createElement("article");
         const image = document.createElement("img");
+
 const imageFiles = [
     "Mountain Tourism website.png",
-    "Mountain Project.png",
+    "Mountain project.png",
     "Alpine Ascents.png",
-    "Sweets website.png",
-    "Personal Portfolio website.png"
+    "sweets website.png",
+    "personal portfolio website.png"
 ];
+
 
 image.src = `assets/images/${imageFiles[index]}`;
 image.alt = project.name;
