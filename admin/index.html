@@ -1,0 +1,86 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nebula Admin Dashboard</title>
+    <link rel="stylesheet" href="admin.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+     <script src="auth.js"></script>
+</head>
+<body>
+ <div class="sidebar">
+    <h2>NEBULA<span>.</span></h2>
+    <p class="menu-title">MAIN MENU</p>
+
+    <a href="#" class="active">
+        <i class="fas fa-chart-pie"></i> Dashboard
+    </a>
+
+    <a href="#projects">
+        <i class="fas fa-folder"></i> Projects
+    </a>
+
+    <a href="#skills">
+        <i class="fas fa-code"></i> Skills
+    </a>
+
+    <a href="../index.html#projects">
+        <i class="fas fa-eye"></i> Dashboard Preview
+    </a>
+
+    <div class="sidebar-bottom">
+        <a href="../index.html">
+            <i class="fas fa-globe"></i> View Portfolio
+            <a href="#" onclick="changePassword()">
+    <i class="fas fa-key"></i> Change Password
+</a>
+        </a>
+    </div>
+</div>
+
+    <main class="main-content">
+        <header>
+            <div>
+                <h1>Dashboard</h1>
+                <p>Welcome back! Manage your portfolio.</p>
+            </div>
+            <div class="admin-profile">
+                <i class="fas fa-user-circle"></i>
+                <span>Admin</span>
+            </div>
+        </header>
+
+        <section class="stats">
+            <div class="stat-card">
+                <i class="fas fa-folder"></i>
+                <h3>Total Projects</h3>
+                <h2 id="projectCount">0</h2>
+            </div>
+
+            <div class="stat-card">
+                <i class="fas fa-code"></i>
+                <h3>Total Skills</h3>
+                <h2 id="skillCount">0</h2>
+            </div>
+        </section>
+
+        <section class="panel" id="projects">
+            <h2>Manage Projects</h2>
+            <p>Add and manage your portfolio projects.</p>
+            <div id="projectList"></div>
+        </section>
+
+        <section class="panel" id="skills">
+            <h2>Manage Skills</h2>
+            <p>Add and manage your technical skills.</p>
+            <div id="skillList"></div>
+        </section>
+
+        
+    </main>
+
+    <script src="admin.js"></script>
+</body>
+</html>
