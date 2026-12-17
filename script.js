@@ -149,7 +149,6 @@ const imageFiles = [
     "personal portfolio website.png"
 ];
 
-
 image.src = `assets/images/${imageFiles[index]}`;
 image.alt = project.name;
 image.className = "project-image";
