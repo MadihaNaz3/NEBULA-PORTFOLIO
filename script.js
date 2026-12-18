@@ -161,6 +161,9 @@ image.src = `assets/images/${imageFiles[index]}`;
 image.alt = project.name;
 image.className = "project-image";
 
+image.loading = "lazy";
+image.decoding = "async";
+
         card.className = "project-card";
 
         const number = document.createElement("span");
