@@ -1052,4 +1052,98 @@ body::before {
     box-shadow: 0 0 20px rgba(169, 155, 255, 0.3);
     transform: translateY(-4px);
 }
+/* EDUCATION SECTION */
+
+.education {
+    padding: 100px 8%;
+    text-align: center;
+    position: relative;
+}
+
+.education h2 {
+    font-size: 2.5rem;
+    margin-bottom: 50px;
+    color: #ffffff;
+    letter-spacing: 2px;
+}
+
+.education-card {
+    max-width: 650px;
+    margin: auto;
+    padding: 40px 30px;
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(210, 200, 255, 0.3);
+    border-radius: 20px;
+    backdrop-filter: blur(15px);
+    box-shadow: 0 8px 35px rgba(180, 160, 255, 0.12);
+    transition: 0.4s ease;
+}
+
+.education-card:hover {
+    transform: translateY(-10px);
+    border-color: #c5aaff;
+    box-shadow: 0 10px 35px rgba(190, 160, 255, 0.25);
+}
+
+.education-card h3 {
+    font-size: 1.8rem;
+    color: #d7c3ff;
+    margin-bottom: 15px;
+}
+
+.education-card p {
+    color: #d0d0d0;
+    font-size: 1rem;
+    line-height: 1.8;
+}
+
+.education-card span {
+    display: inline-block;
+    margin: 15px 0;
+    padding: 8px 18px;
+    border-radius: 30px;
+    background: rgba(190, 160, 255, 0.15);
+    color: #d7c3ff;
+    font-size: 0.9rem;
+    border: 1px solid rgba(190, 160, 255, 0.3);
+}
+.hero-visual-image {
+    width: 100%;
+    max-width: 560px;
+    height: auto;
+    display: block;
+    object-fit: contain;
+}
+/* Education Theme - Emerald Green */
+
+.education-card {
+    border: 1px solid rgba(46, 204, 150, 0.25);
+    background: rgba(20, 55, 48, 0.45);
+    box-shadow: 0 0 15px rgba(46, 204, 150, 0.08);
+    transition: 0.4s ease;
+}
+
+.education-card:hover {
+    border-color: #35d6a5;
+    box-shadow: 0 0 25px rgba(46, 214, 165, 0.25);
+    transform: translateY(-8px);
+}
+
+.education-card h3 {
+    color: #42dcb0;
+}
+
+.education-card p {
+    color: #c5d8d2;
+}
+
+.education-card span {
+    color: #42dcb0;
+    background: rgba(46, 214, 165, 0.12);
+    border: 1px solid rgba(46, 214, 165, 0.35);
+}
+
+.education-icon {
+    color: #42dcb0;
+}
 
